@@ -1,4 +1,4 @@
-# Step-by-Step: From Zero to Running GitHub Automation
+# 🚀 Step-by-Step: From Zero to Running GitHub Automation
 
 ## 1. Install tools (once)
 

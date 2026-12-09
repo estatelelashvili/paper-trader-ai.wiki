@@ -1,4 +1,4 @@
-# Automation Prompt #2: AI Pull Request Reviewer
+# 🤖 Automation Prompt #2: AI Pull Request Reviewer
 
 Adds a GitHub Actions workflow that reviews every pull request diff with Google Gemini (a low-cost model), spots bugs, and posts inline feedback.
 Prerequisite: the repo and workflow permissions from `01-code-quality-security-automation.md`.

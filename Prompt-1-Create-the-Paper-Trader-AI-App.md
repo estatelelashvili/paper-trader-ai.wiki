@@ -1,4 +1,4 @@
-# Prompt #1: Create the Paper Trader AI App
+# 📈 Prompt #1: Create the Paper Trader AI App
 
 Builds the complete Next.js paper-trading analyzer (live prices, logos, Gemini analysis) in one pass.
 Automation prompts (CI, reviews, releases) live in separate files.

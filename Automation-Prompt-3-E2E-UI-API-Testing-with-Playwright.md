@@ -1,4 +1,4 @@
-# Automation Prompt #3: E2E UI & API Testing with Playwright
+# 🧪 Automation Prompt #3: E2E UI & API Testing with Playwright
 
 Adds Playwright tests that verify the UI flows and the `/api/analyze` route on every pull request, running on GitHub's runner.
 Prerequisite: the app from `prompts/app/01-create-paper-trader-app.md` and the workflows from automations #1 and #2.

@@ -1,4 +1,4 @@
-# How to Use the AI Trader App
+# 🎮 How to Use the AI Trader App
 
 Paper Trader AI shows live prices for 12 assets and asks Gemini for a simulated paper-trading suggestion.
 Nothing here is real trading or financial advice.

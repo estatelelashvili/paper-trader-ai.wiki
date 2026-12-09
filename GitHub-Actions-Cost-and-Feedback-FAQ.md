@@ -1,4 +1,4 @@
-# GitHub Actions: Cost and Feedback FAQ
+# 💰 GitHub Actions: Cost and Feedback FAQ
 
 ## Is our automation free?
 
